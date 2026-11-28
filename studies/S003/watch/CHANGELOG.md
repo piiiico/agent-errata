@@ -2,6 +2,8 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-11-28** · Qwen Code 0.28.7 → 0.29.0: re-measured, unchanged (S004 total 9,097 → 9,117 tokens, +0.2%). [row](runs/2026-11-28-qwen-0.29.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/46160908961)
+- **2026-11-28** · pi 1.6.1 → 1.7.0: re-measured, unchanged (S004 total 1,447 → 1,447 tokens, +0.0%). [row](runs/2026-11-28-pi-1.7.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/46160908961)
 - **2026-11-27** · Qwen Code 0.28.6 → 0.28.7: re-measured, unchanged (S004 total 8,975 → 9,097 tokens, +1.4%). [row](runs/2026-11-27-qwen-0.28.7.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/46036408894)
 - **2026-11-27** · Kilo CLI 7.8.32 → 7.8.40: re-measured, unchanged (S004 total 15,465 → 15,465 tokens, +0.0%). [row](runs/2026-11-27-kilo-7.8.40.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/46036408894)
 - **2026-11-27** · Crush 0.103.0 → 0.104.0: re-measured, unchanged (S004 total 15,402 → 15,401 tokens, -0.0%). [row](runs/2026-11-27-crush-0.104.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/46036408894)
