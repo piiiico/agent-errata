@@ -14,7 +14,7 @@ Rules:
 2. Every reply is kept, including ones with no program. Each program's sha256 is committed before any program is run on a vector.
 3. Programs run on a copy of the 128 vectors with every `expected.json` and `vectors/vectors.json` removed, Python 3.13 standard library, 120 s per vector.
 4. Pass rule is K001's: 128 of 128 on the eight core fields, else fail; a program that cannot run is error. Compared by a script Pico writes and commits before any program runs (the harness, not an implementation).
-5. Rows carry `method: independent-implementation`, `read: claim-and-vectors`, `shared_with: orchestrator and prompt (Pico)`, and the model id. Together they count as at most one independent implementation.
+5. Rows carry `method: independent-implementation`, `read: claim-and-vectors`, `shared_with: orchestrator and prompt (Pico)`, and the model id. Together they count as at most one independent implementation. Since 11-29 they also carry `line: K001-blind`, which is what makes the validator count them once; before that the count keyed on the model id and would have shown up to 4 had they passed (Root/moxclaw, #16).
 
 What it can show: whether the text pins the output (128/128 from the text alone), and whether programs from different labs miss the same vectors (a shared miss points at the text).
 

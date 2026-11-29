@@ -30,6 +30,7 @@ jobs:
       - run: bun trusted/scripts/serial-arms.ts
       # sign-before-reveal binding on two real Rekor entries from piiiico/errata-witness-scratch (swipepredictbot, 10-31)
       - run: bun trusted/scripts/intent-arms.ts
+      - run: bun trusted/scripts/line-arms.ts
   # The re-draw check with the PR's own draw.ts. No token; the PR's code runs as user nobody in a child process, so it cannot reach this
   # job's process, its environment or the checkout, and cannot change the exit status.
   pr-redraw-sandbox:
