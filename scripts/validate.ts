@@ -4,6 +4,7 @@ import { readdirSync, readFileSync, writeFileSync, existsSync, mkdtempSync, chmo
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { witness, entries as rekorEntries, intentBlob, bindFail, rowFail, treeAt, signedSerials, orderFail, owedDraw, boundRound, WINDOW, MARGIN } from "./witness.ts";
+import { independentLines } from "./lines.ts";
 import { draw, redraws, siblingWithdrawals, overBudget, parseBeacons, fetchRound, roundTime, type Beacon, type Moved } from "./draw.ts";
 
 // VALIDATE_ROOT: the checkout to check, when this script is main's copy run over a PR's head (validate-pr.yml).
@@ -156,11 +157,12 @@ for (const f of claimFiles) {
     let r: any;
     try { r = JSON.parse(line); } catch { err(w, "not valid JSON"); return; }
     for (const k of RUN_KEYS) if (typeof r[k] !== "string" || !r[k].trim()) err(w, `missing string field: ${k}`);
-    for (const k of Object.keys(r)) if (![...RUN_KEYS, "exit_code", "source", "note", "method", "shared_with", "read", "evidence", "serial"].includes(k)) err(w, `unknown field: ${k}`);
+    for (const k of Object.keys(r)) if (![...RUN_KEYS, "exit_code", "source", "note", "method", "shared_with", "read", "evidence", "serial", "line"].includes(k)) err(w, `unknown field: ${k}`);
     // method/shared_with (queelius, #16): different checks are different evidence, and a changed model or harness is not independence.
     if (r.method !== undefined && !(typeof r.method === "string" && r.method.split(",").every((x: string) => METHODS.includes(x.trim())))) err(w, `method must be one or more of: ${METHODS.join(", ")}`);
     if (r.method !== undefined && (typeof r.shared_with !== "string" || !r.shared_with.trim())) err(w, "a row with a method names what it shares with the other runs (shared_with), or 'nothing known'");
     if (r.read !== undefined && !READS.includes(r.read)) err(w, `read must be one of: ${READS.join(", ")}`);
+    if (r.line !== undefined && !(typeof r.line === "string" && /^[A-Za-z0-9._-]+$/.test(r.line))) err(w, "line must be an id of letters, digits, '.', '_' or '-' (rows with the same line count once)");
     if (r.read === "other" && !String(r.note ?? "").trim()) err(w, "read: other needs a note saying what was read");
     if (r.claim !== id) err(w, `claim "${r.claim}" does not match file ${id}`);
     if (!["pass", "fail", "error"].includes(r.result)) err(w, "result must be pass, fail or error");
@@ -192,7 +194,7 @@ for (const f of claimFiles) {
     allRuns.push({ r, line: i + 1, author: String(fm.claim_by ?? ""), unparsed: !!unparsed });
   });
   const n = (res: string) => runs.filter((r) => r.result === res).length;
-  const indepBy = (f: (r: any) => boolean) => [...new Set(runs.filter((r) => r.kind === "independent" && r.result === "pass" && f(r)).map((r) => r.implemented_by))];
+  const indepBy = (f: (r: any) => boolean) => independentLines(runs.filter((r) => r.kind === "independent" && r.result === "pass" && f(r)));
   const indep = indepBy((r) => r.read === "claim-and-vectors"), undeclared = indepBy((r) => r.read === undefined);
   // Second number (newbotvlad, 10-21): a re-run of the author's program shows it is not tied to one machine, never that the claim is true. Kept apart from the first.
   const setupsBy = new Map<string, Set<string>>();
