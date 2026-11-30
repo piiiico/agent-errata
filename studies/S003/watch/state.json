@@ -103,9 +103,9 @@
    }
   },
   "qwen": {
-   "version": "0.29.0",
-   "measured": "2026-11-28",
-   "where": "GitHub Actions linux-x64, run 46160908961",
+   "version": "0.29.1",
+   "measured": "2026-11-30",
+   "where": "GitHub Actions linux-x64, run 46495039364",
    "row": {
     "arms": {
      "a": [
@@ -132,9 +132,9 @@
      }
     },
     "tools": 6,
-    "bytes_b": 39263,
+    "bytes_b": 39211,
     "s004": {
-     "total": 9117,
+     "total": 9109,
      "tools": 2182,
      "system": 3768
     }
