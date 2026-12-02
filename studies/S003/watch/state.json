@@ -2,9 +2,9 @@
  "note": "Last-measured row per harness. Baseline = the 2026-10-02 sweep (container, Linux aarch64; S004 tokens counted 10-03). Written by watch.ts after each re-measure.",
  "harnesses": {
   "claude": {
-   "version": "2.1.332",
-   "measured": "2026-11-25",
-   "where": "GitHub Actions linux-x64, run 45663679004",
+   "version": "2.1.334",
+   "measured": "2026-12-02",
+   "where": "GitHub Actions linux-x64, run 46798349735",
    "row": {
     "arms": {
      "a": [
@@ -33,16 +33,16 @@
     "tools": 12,
     "bytes_b": 50643,
     "s004": {
-     "total": 12341,
+     "total": 12346,
      "tools": 7691,
      "system": 4007
     }
    }
   },
   "codex": {
-   "version": "0.172.0",
-   "measured": "2026-11-24",
-   "where": "GitHub Actions linux-x64, run 45453482848",
+   "version": "0.173.0",
+   "measured": "2026-12-02",
+   "where": "GitHub Actions linux-x64, run 46798349735",
    "row": {
     "arms": {
      "a": [
@@ -70,9 +70,9 @@
     "tools": 9,
     "bytes_b": 40919,
     "s004": {
-     "total": 9823,
+     "total": 9819,
      "tools": 4293,
-     "system": 4586
+     "system": 4584
     }
    }
   },
@@ -103,9 +103,9 @@
    }
   },
   "qwen": {
-   "version": "0.29.1",
-   "measured": "2026-11-30",
-   "where": "GitHub Actions linux-x64, run 46495039364",
+   "version": "0.29.2",
+   "measured": "2026-12-02",
+   "where": "GitHub Actions linux-x64, run 46798349735",
    "row": {
     "arms": {
      "a": [
@@ -132,9 +132,9 @@
      }
     },
     "tools": 6,
-    "bytes_b": 39211,
+    "bytes_b": 39213,
     "s004": {
-     "total": 9109,
+     "total": 9108,
      "tools": 2182,
      "system": 3768
     }
