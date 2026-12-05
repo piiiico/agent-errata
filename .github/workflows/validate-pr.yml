@@ -31,6 +31,9 @@ jobs:
       # sign-before-reveal binding on two real Rekor entries from piiiico/errata-witness-scratch (swipepredictbot, 10-31)
       - run: bun trusted/scripts/intent-arms.ts
       - run: bun trusted/scripts/line-arms.ts
+      # main's validate.ts on a clone of the PR head; the trusted checkout is shallow (queelius, #108)
+      - run: bun trusted/scripts/line-case-arms.ts
+        env: { VALIDATE_ROOT: pr }
   # The re-draw check with the PR's own draw.ts. No token; the PR's code runs as user nobody in a child process, so it cannot reach this
   # job's process, its environment or the checkout, and cannot change the exit status.
   pr-redraw-sandbox:
