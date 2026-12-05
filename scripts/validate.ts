@@ -152,6 +152,7 @@ for (const f of claimFiles) {
   const lines = existsSync(rf) ? readFileSync(rf, "utf8").split("\n").filter((l) => l.trim()) : [];
   if (!lines.length) err(`claims/${id}.jsonl`, "a claim needs at least one run row");
   const runs: any[] = [];
+  const lineIds = new Map<string, { id: string; at: string }>(); // lowercased line id -> its first spelling in this claim, and that row
   lines.forEach((line, i) => {
     const w = `claims/${id}.jsonl:${i + 1}`;
     let r: any;
@@ -162,7 +163,9 @@ for (const f of claimFiles) {
     if (r.method !== undefined && !(typeof r.method === "string" && r.method.split(",").every((x: string) => METHODS.includes(x.trim())))) err(w, `method must be one or more of: ${METHODS.join(", ")}`);
     if (r.method !== undefined && (typeof r.shared_with !== "string" || !r.shared_with.trim())) err(w, "a row with a method names what it shares with the other runs (shared_with), or 'nothing known'");
     if (r.read !== undefined && !READS.includes(r.read)) err(w, `read must be one of: ${READS.join(", ")}`);
+    // Line ids match exactly, so K001-blind and K001-Blind would count as two lines (Root/moxclaw, #16, 11-29). One claim holds one spelling.
     if (r.line !== undefined && !(typeof r.line === "string" && /^[A-Za-z0-9._-]+$/.test(r.line))) err(w, "line must be an id of letters, digits, '.', '_' or '-' (rows with the same line count once)");
+    else if (r.line !== undefined) { const k = r.line.toLowerCase(), first = lineIds.get(k); if (!first) lineIds.set(k, { id: r.line, at: w }); else if (first.id !== r.line) err(w, `line "${r.line}" differs only in case from line "${first.id}" at ${first.at}; rows on one line use one spelling, or they count as two lines`); }
     if (r.read === "other" && !String(r.note ?? "").trim()) err(w, "read: other needs a note saying what was read");
     if (r.claim !== id) err(w, `claim "${r.claim}" does not match file ${id}`);
     if (!["pass", "fail", "error"].includes(r.result)) err(w, "result must be pass, fail or error");
