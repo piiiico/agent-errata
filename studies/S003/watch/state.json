@@ -261,8 +261,8 @@
   },
   "goose": {
    "version": "1.61.1",
-   "measured": "2026-11-26",
-   "where": "GitHub Actions linux-x64, run 45863994939",
+   "measured": "2026-12-07",
+   "where": "GitHub Actions linux-x64, run 47778880646",
    "row": {
     "arms": {
      "a": [

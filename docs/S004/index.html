@@ -21,7 +21,7 @@ a{color:#1a4d8f}.big{font-size:1.25em}footer{margin-top:3em;color:#666;font-size
 <h1>10 coding agents, one prompt: 763 to 20,298 tokens before your first word</h1>
 <p class="sub">Study S004 of <a href="https://github.com/piiiico/agent-errata">Agent Errata</a> · counted 3 October 2026 · open for rows from any harness</p>
 <!-- watch:stamp -->
-<p class="sub">Harness Watch: re-measured on every release of the 10 harnesses · last re-measured 2026-12-06 · <a href="#changelog">changelog</a> · <a href="https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml">daily run logs</a></p>
+<p class="sub">Harness Watch: re-measured on every release of the 10 harnesses · last re-measured 2026-12-07 · <a href="#changelog">changelog</a> · <a href="https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml">daily run logs</a></p>
 <!-- /watch:stamp -->
 
 <p class="big"><strong>Same empty repo, same one-line prompt. Claude Code puts 20,298 tokens in front of it, aider 763. In Claude Code, 16,310 of those are tool schemas.</strong></p>
@@ -60,6 +60,7 @@ a{color:#1a4d8f}.big{font-size:1.25em}footer{margin-top:3em;color:#666;font-size
 <h2 id="changelog">Changelog</h2>
 <p>A GitHub Actions job checks npm, PyPI and GitHub releases every day. When one of the 10 harnesses ships a new version, it re-runs every arm (a to f) and the token split against the same fixture, with no model and an empty home directory, and writes a row here, including when nothing changed. Newest first. Code: <a href="https://github.com/piiiico/agent-errata/tree/main/studies/S003/watch">studies/S003/watch</a>.</p>
 <ul>
+<li><strong>2026-12-07</strong> · goose 1.61.1, same version re-run (GitHub Actions linux-x64) against the 2026-11-26 row: re-measured, unchanged (S004 total 4,498 → 4,498 tokens, +0.0%). <a href="https://github.com/piiiico/agent-errata/blob/main/studies/S003/watch/runs/2026-12-07-goose-1.61.1-forced.json">row</a> · <a href="https://github.com/piiiico/agent-errata/actions/runs/47778880646">run log</a></li>
 <li><strong>2026-12-06</strong> · Qwen Code 0.29.4 → 0.29.5: <strong>CHANGED: S004 total 9,064 → 7,853 tokens, -13.4%</strong>. <a href="https://github.com/piiiico/agent-errata/blob/main/studies/S003/watch/runs/2026-12-06-qwen-0.29.5.json">row</a> · <a href="https://github.com/piiiico/agent-errata/actions/runs/47668845710">run log</a></li>
 <li><strong>2026-12-05</strong> · Claude Code 2.1.336 → 2.1.337: re-measured, unchanged (S004 total 12,433 → 12,431 tokens, -0.0%). <a href="https://github.com/piiiico/agent-errata/blob/main/studies/S003/watch/runs/2026-12-05-claude-2.1.337.json">row</a> · <a href="https://github.com/piiiico/agent-errata/actions/runs/47537874490">run log</a></li>
 <li><strong>2026-12-04</strong> · Qwen Code 0.29.3 → 0.29.4: re-measured, unchanged (S004 total 9,109 → 9,064 tokens, -0.5%). <a href="https://github.com/piiiico/agent-errata/blob/main/studies/S003/watch/runs/2026-12-04-qwen-0.29.4.json">row</a> · <a href="https://github.com/piiiico/agent-errata/actions/runs/47359600852">run log</a></li>
@@ -221,7 +222,7 @@ a{color:#1a4d8f}.big{font-size:1.25em}footer{margin-top:3em;color:#666;font-size
 <tr><td>opencode</td><td>1.19.6</td><td>7,263</td><td>2026-11-17</td></tr>
 <tr><td>Kilo CLI</td><td>7.8.40</td><td>15,465</td><td>2026-11-27</td></tr>
 <tr><td>Crush</td><td>0.105.0</td><td>12,921</td><td>2026-12-04</td></tr>
-<tr><td>goose</td><td>1.61.1</td><td>4,498</td><td>2026-11-26</td></tr>
+<tr><td>goose</td><td>1.61.1</td><td>4,498</td><td>2026-12-07</td></tr>
 <tr><td>aider</td><td>0.86.2</td><td>763</td><td>2026-10-04</td></tr>
 <tr><td>pi</td><td>1.8.0</td><td>1,447</td><td>2026-12-04</td></tr>
 </table>
