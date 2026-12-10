@@ -2,6 +2,12 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-10** · Qwen Code 0.29.8 → 0.29.9: re-measured, unchanged (S004 total 7,483 → 7,494 tokens, +0.1%). [row](runs/2026-12-10-qwen-0.29.9.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48667803318)
+- **2026-12-10** · pi 1.9.0 → 1.9.1: re-measured, unchanged (S004 total 1,447 → 1,470 tokens, +1.6%). [row](runs/2026-12-10-pi-1.9.1.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48667803318)
+- **2026-12-10** · goose 1.62.0 → 1.63.0: re-measured, unchanged (S004 total 4,498 → 4,498 tokens, +0.0%). [row](runs/2026-12-10-goose-1.63.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48667803318)
+- **2026-12-10** · Crush 0.105.0 → 1.0.0: re-measured, unchanged (S004 total 12,921 → 13,205 tokens, +2.2%). [row](runs/2026-12-10-crush-1.0.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48667803318)
+- **2026-12-10** · Codex CLI 0.175.0 → 0.176.0: re-measured, unchanged (S004 total 10,661 → 9,953 tokens, -6.6%, tools 9 → 8). [row](runs/2026-12-10-codex-0.176.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48667803318)
+- **2026-12-10** · Claude Code 2.1.337 → 2.1.341: re-measured, unchanged (S004 total 12,431 → 12,530 tokens, +0.8%). [row](runs/2026-12-10-claude-2.1.341.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48667803318)
 - **2026-12-09** · Qwen Code 0.29.7 → 0.29.8: re-measured, unchanged (S004 total 7,481 → 7,483 tokens, +0.0%). [row](runs/2026-12-09-qwen-0.29.8.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48406918013)
 - **2026-12-09** · pi 1.8.0 → 1.9.0: re-measured, unchanged (S004 total 1,447 → 1,447 tokens, +0.0%). [row](runs/2026-12-09-pi-1.9.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48406918013)
 - **2026-12-09** · Gemini CLI 0.72.1 → 0.73.0: re-measured, unchanged (S004 total 8,862 → 8,862 tokens, +0.0%). [row](runs/2026-12-09-gemini-0.73.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/48406918013)
