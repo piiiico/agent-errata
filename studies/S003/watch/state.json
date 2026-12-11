@@ -40,9 +40,9 @@
    }
   },
   "codex": {
-   "version": "0.176.0",
-   "measured": "2026-12-10",
-   "where": "GitHub Actions linux-x64, run 48667803318",
+   "version": "0.177.3",
+   "measured": "2026-12-11",
+   "where": "GitHub Actions linux-x64, run 48899853330",
    "row": {
     "arms": {
      "a": [
@@ -70,9 +70,9 @@
     "tools": 8,
     "bytes_b": 41549,
     "s004": {
-     "total": 9953,
+     "total": 9949,
      "tools": 3901,
-     "system": 5091
+     "system": 5086
     }
    }
   },
@@ -322,9 +322,9 @@
    }
   },
   "pi": {
-   "version": "1.9.1",
-   "measured": "2026-12-10",
-   "where": "GitHub Actions linux-x64, run 48667803318",
+   "version": "1.10.0",
+   "measured": "2026-12-11",
+   "where": "GitHub Actions linux-x64, run 48899853330",
    "row": {
     "arms": {
      "a": [
@@ -352,7 +352,7 @@
      }
     },
     "tools": 4,
-    "bytes_b": 5873,
+    "bytes_b": 5876,
     "s004": {
      "total": 1470,
      "tools": 714,
