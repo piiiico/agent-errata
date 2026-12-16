@@ -2,9 +2,9 @@
  "note": "Last-measured row per harness. Baseline = the 2026-10-02 sweep (container, Linux aarch64; S004 tokens counted 10-03). Written by watch.ts after each re-measure.",
  "harnesses": {
   "claude": {
-   "version": "2.1.347",
-   "measured": "2026-12-15",
-   "where": "GitHub Actions linux-x64, run 49443036183",
+   "version": "2.1.348",
+   "measured": "2026-12-16",
+   "where": "GitHub Actions linux-x64, run 49701530724",
    "row": {
     "arms": {
      "a": [
@@ -31,18 +31,18 @@
      }
     },
     "tools": 12,
-    "bytes_b": 51393,
+    "bytes_b": 51624,
     "s004": {
-     "total": 12535,
-     "tools": 7735,
-     "system": 4141
+     "total": 12581,
+     "tools": 7789,
+     "system": 4144
     }
    }
   },
   "codex": {
-   "version": "0.177.4",
-   "measured": "2026-12-12",
-   "where": "GitHub Actions linux-x64, run 49033937635",
+   "version": "0.178.0",
+   "measured": "2026-12-16",
+   "where": "GitHub Actions linux-x64, run 49701530724",
    "row": {
     "arms": {
      "a": [
@@ -70,16 +70,16 @@
     "tools": 8,
     "bytes_b": 41549,
     "s004": {
-     "total": 9941,
+     "total": 9984,
      "tools": 3901,
      "system": 5090
     }
    }
   },
   "gemini": {
-   "version": "0.73.0",
-   "measured": "2026-12-09",
-   "where": "GitHub Actions linux-x64, run 48406918013",
+   "version": "0.74.0",
+   "measured": "2026-12-16",
+   "where": "GitHub Actions linux-x64, run 49701530724",
    "row": {
     "arms": {
      "a": [
@@ -94,7 +94,7 @@
      "f": {}
     },
     "tools": 8,
-    "bytes_b": 40750,
+    "bytes_b": 40751,
     "s004": {
      "total": 8862,
      "tools": 1747,
@@ -103,9 +103,9 @@
    }
   },
   "qwen": {
-   "version": "0.30.0",
-   "measured": "2026-12-13",
-   "where": "GitHub Actions linux-x64, run 49168623404",
+   "version": "0.30.3",
+   "measured": "2026-12-16",
+   "where": "GitHub Actions linux-x64, run 49701530724",
    "row": {
     "arms": {
      "a": [
@@ -132,11 +132,11 @@
      }
     },
     "tools": 6,
-    "bytes_b": 26676,
+    "bytes_b": 31571,
     "s004": {
-     "total": 6178,
+     "total": 7337,
      "tools": 2012,
-     "system": 3069
+     "system": 3023
     }
    }
   },
@@ -178,9 +178,9 @@
    }
   },
   "kilo": {
-   "version": "7.8.40",
-   "measured": "2026-11-27",
-   "where": "GitHub Actions linux-x64, run 46036408894",
+   "version": "7.9.0",
+   "measured": "2026-12-16",
+   "where": "GitHub Actions linux-x64, run 49701530724",
    "row": {
     "arms": {
      "a": [
