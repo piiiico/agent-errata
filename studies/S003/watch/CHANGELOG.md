@@ -2,6 +2,12 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2026-12-18** · Qwen Code 0.30.5 → 0.30.6: re-measured, unchanged (S004 total 7,333 → 7,331 tokens, -0.0%). [row](runs/2026-12-18-qwen-0.30.6.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50299769297)
+- **2026-12-18** · goose 1.63.0 → 1.64.0: re-measured, unchanged (S004 total 4,498 → 4,498 tokens, +0.0%). [row](runs/2026-12-18-goose-1.64.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50299769297)
+- **2026-12-18** · Gemini CLI 0.74.0 → 0.74.1: re-measured, unchanged (S004 total 8,862 → 8,862 tokens, +0.0%). [row](runs/2026-12-18-gemini-0.74.1.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50299769297)
+- **2026-12-18** · Crush 1.0.0 → 1.1.0: re-measured, unchanged (S004 total 13,205 → 13,233 tokens, +0.2%). [row](runs/2026-12-18-crush-1.1.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50299769297)
+- **2026-12-18** · Codex CLI 0.178.0 → 0.179.0: re-measured, unchanged (S004 total 9,984 → 9,969 tokens, -0.2%). [row](runs/2026-12-18-codex-0.179.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50299769297)
+- **2026-12-18** · Claude Code 2.1.351 → 2.1.352: re-measured, unchanged (S004 total 12,642 → 12,652 tokens, +0.1%). [row](runs/2026-12-18-claude-2.1.352.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50299769297)
 - **2026-12-17** · Qwen Code 0.30.3 → 0.30.5: re-measured, unchanged (S004 total 7,337 → 7,333 tokens, -0.1%). [row](runs/2026-12-17-qwen-0.30.5.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50062436442)
 - **2026-12-17** · Claude Code 2.1.348 → 2.1.351: re-measured, unchanged (S004 total 12,581 → 12,642 tokens, +0.5%). [row](runs/2026-12-17-claude-2.1.351.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/50062436442)
 - **2026-12-16** · Qwen Code 0.30.0 → 0.30.3: CHANGED: S004 total 6,178 → 7,337 tokens, +18.8%. [row](runs/2026-12-16-qwen-0.30.3.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/49701530724)
