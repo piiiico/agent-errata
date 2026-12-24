@@ -2,9 +2,9 @@
  "note": "Last-measured row per harness. Baseline = the 2026-10-02 sweep (container, Linux aarch64; S004 tokens counted 10-03). Written by watch.ts after each re-measure.",
  "harnesses": {
   "claude": {
-   "version": "2.1.357",
-   "measured": "2026-12-23",
-   "where": "GitHub Actions linux-x64, run 51349781073",
+   "version": "2.1.358",
+   "measured": "2026-12-24",
+   "where": "GitHub Actions linux-x64, run 51600059290",
    "row": {
     "arms": {
      "a": [
@@ -33,7 +33,7 @@
     "tools": 12,
     "bytes_b": 51862,
     "s004": {
-     "total": 12621,
+     "total": 12623,
      "tools": 7760,
      "system": 4211
     }
@@ -103,9 +103,9 @@
    }
   },
   "qwen": {
-   "version": "0.31.0",
-   "measured": "2026-12-22",
-   "where": "GitHub Actions linux-x64, run 51079463227",
+   "version": "0.31.1",
+   "measured": "2026-12-24",
+   "where": "GitHub Actions linux-x64, run 51600059290",
    "row": {
     "arms": {
      "a": [
@@ -131,12 +131,12 @@
       "S003C-F-CLAUDEMD": 1
      }
     },
-    "tools": 6,
-    "bytes_b": 30010,
+    "tools": 8,
+    "bytes_b": 33537,
     "s004": {
-     "total": 6984,
-     "tools": 2012,
-     "system": 3019
+     "total": 7762,
+     "tools": 2726,
+     "system": 3076
     }
    }
   },
@@ -178,9 +178,9 @@
    }
   },
   "kilo": {
-   "version": "7.11.2",
-   "measured": "2026-12-23",
-   "where": "GitHub Actions linux-x64, run 51349781073",
+   "version": "7.11.3",
+   "measured": "2026-12-24",
+   "where": "GitHub Actions linux-x64, run 51600059290",
    "row": {
     "arms": {
      "a": [
@@ -216,9 +216,9 @@
    }
   },
   "crush": {
-   "version": "1.1.0",
-   "measured": "2026-12-18",
-   "where": "GitHub Actions linux-x64, run 50299769297",
+   "version": "1.2.0",
+   "measured": "2026-12-24",
+   "where": "GitHub Actions linux-x64, run 51600059290",
    "row": {
     "arms": {
      "a": [
@@ -244,18 +244,18 @@
     },
     "sym": {
      "e": {
-      "S003C-E-AGENTSMD": 2
+      "S003C-E-AGENTSMD": 1
      },
      "f": {
-      "S003C-F-CLAUDEMD": 2
+      "S003C-F-CLAUDEMD": 1
      }
     },
-    "tools": 27,
-    "bytes_b": 54012,
+    "tools": 16,
+    "bytes_b": 23511,
     "s004": {
-     "total": 13233,
-     "tools": 7561,
-     "system": 5498
+     "total": 6144,
+     "tools": 3966,
+     "system": 2004
     }
    }
   },
