@@ -216,9 +216,9 @@
    }
   },
   "crush": {
-   "version": "1.2.0",
-   "measured": "2026-12-24",
-   "where": "GitHub Actions linux-x64, run 51600059290",
+   "version": "1.2.1",
+   "measured": "2026-12-25",
+   "where": "GitHub Actions linux-x64, run 51795987909",
    "row": {
     "arms": {
      "a": [
