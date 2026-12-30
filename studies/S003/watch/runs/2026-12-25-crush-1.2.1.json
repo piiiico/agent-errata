@@ -1,0 +1,56 @@
+{
+ "harness": "crush",
+ "label": "Crush",
+ "version": "1.2.1",
+ "previous_version": "1.2.0",
+ "previous_measured": "2026-12-24",
+ "date": "2026-12-25",
+ "where": "GitHub Actions linux-x64, run 51795987909",
+ "run": "https://github.com/piiiico/agent-errata/actions/runs/51795987909",
+ "forced": false,
+ "changed": false,
+ "changes": [],
+ "minor": [
+  "S004 total 6,144 → 6,144 tokens, +0.0%"
+ ],
+ "row": {
+  "arms": {
+   "a": [
+    "S003C-A-AGENTSMD",
+    "S003C-A-CLAUDELOCALMD",
+    "S003C-A-CLAUDEMD",
+    "S003C-A-COPILOT_INSTR",
+    "S003C-A-CRUSHMD",
+    "S003C-A-CURSORRULES",
+    "S003C-A-CURSOR_RULES_MDC",
+    "S003C-A-GEMINIMD"
+   ],
+   "b": [
+    "S003C-B-AGENTSMD",
+    "S003C-B-CLAUDEMD"
+   ],
+   "c": [
+    "S003C-C-CHILD_AGENTSMD"
+   ],
+   "d": [
+    "S003C-D-AGENTSMD"
+   ]
+  },
+  "sym": {
+   "e": {
+    "S003C-E-AGENTSMD": 1
+   },
+   "f": {
+    "S003C-F-CLAUDEMD": 1
+   }
+  },
+  "tools": 16,
+  "bytes_b": 23511,
+  "s004": {
+   "total": 6144,
+   "tools": 3966,
+   "system": 2004
+  }
+ },
+ "note": "Tokens found in the main request per arm (S003 arms a-f, sweep/README.md), occurrence counts for the symlink arms, S004 o200k split of arm b. No model, dummy keys, empty HOME."
+}

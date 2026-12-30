@@ -1,0 +1,51 @@
+{
+ "harness": "qwen",
+ "label": "Qwen Code",
+ "version": "0.34.0",
+ "previous_version": "0.33.1",
+ "previous_measured": "2026-12-28",
+ "date": "2026-12-29",
+ "where": "GitHub Actions linux-x64, run 52549027464",
+ "run": "https://github.com/piiiico/agent-errata/actions/runs/52549027464",
+ "forced": false,
+ "changed": false,
+ "changes": [],
+ "minor": [
+  "S004 total 7,777 → 7,873 tokens, +1.2%",
+  "tools 8 → 9"
+ ],
+ "row": {
+  "arms": {
+   "a": [
+    "S003C-A-AGENTSMD",
+    "S003C-A-QWENMD"
+   ],
+   "b": [
+    "S003C-B-AGENTSMD"
+   ],
+   "c": [
+    "S003C-C-CHILD_AGENTSMD",
+    "S003C-C-ROOT_AGENTSMD"
+   ],
+   "d": [
+    "S003C-D-AGENTSMD"
+   ]
+  },
+  "sym": {
+   "e": {
+    "S003C-E-AGENTSMD": 1
+   },
+   "f": {
+    "S003C-F-CLAUDEMD": 1
+   }
+  },
+  "tools": 9,
+  "bytes_b": 34001,
+  "s004": {
+   "total": 7873,
+   "tools": 2829,
+   "system": 3083
+  }
+ },
+ "note": "Tokens found in the main request per arm (S003 arms a-f, sweep/README.md), occurrence counts for the symlink arms, S004 o200k split of arm b. No model, dummy keys, empty HOME."
+}

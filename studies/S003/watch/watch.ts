@@ -38,12 +38,20 @@ async function latest(h: Harness): Promise<string> {
   if (s.npm) v = (await get(`https://registry.npmjs.org/${s.npm}/latest`)).version;
   else if (s.pypi) v = (await get(`https://pypi.org/pypi/${s.pypi}/json`)).info?.version;
   else if (s.github) {
+    // newest release that ships our install asset: goose v1.62.0 published with only goose-acp-* after its release
+    // workflow failed (block/goose run 47397731600), so releases/latest named a version nothing can install.
     const tok = process.env.GITHUB_TOKEN;
-    v = (await get(`https://api.github.com/repos/${s.github}/releases/latest`, tok ? { authorization: `Bearer ${tok}` } : {})).tag_name?.replace(/^v/, "");
+    const rels: any[] = await get(`https://api.github.com/repos/${s.github}/releases?per_page=20`, tok ? { authorization: `Bearer ${tok}` } : {});
+    const ok = rels.find((r) => !r.draft && !r.prerelease && r.assets?.some((a: any) => a.name === gooseAsset()));
+    const top = rels.find((r) => !r.draft && !r.prerelease);
+    if (ok && top && ok !== top) console.log(`  ${h.id}: ${top.tag_name} has no ${gooseAsset()}; using ${ok.tag_name}`);
+    v = ok?.tag_name?.replace(/^v/, "");
   }
   if (!v || !/^\d+\.\d+/.test(v)) throw new Error(`unparseable version ${JSON.stringify(v)}`);
   return v;
 }
+
+const gooseAsset = () => `goose-${process.arch === "arm64" ? "aarch64" : "x86_64"}-unknown-linux-gnu.tar.bz2`;
 
 function install(h: Harness, v: string): string {
   const dir = `${WORK}/install/${h.id}-${v}`;
@@ -62,8 +70,7 @@ function install(h: Harness, v: string): string {
   // github release tarball (goose): goose-<arch>-unknown-linux-gnu.tar.bz2
   if (!existsSync(`${dir}/${h.bin}`)) {
     mkdirSync(dir, { recursive: true });
-    const arch = process.arch === "arm64" ? "aarch64" : "x86_64";
-    const url = `https://github.com/${s.github}/releases/download/v${v}/goose-${arch}-unknown-linux-gnu.tar.bz2`;
+    const url = `https://github.com/${s.github}/releases/download/v${v}/${gooseAsset()}`;
     sh(["sh", "-c", `curl -fsSL "${url}" | tar -xjf - -C "${dir}" && f=$(find "${dir}" -type f -name ${h.bin} | head -1) && [ -n "$f" ] && mv -f "$f" "${dir}/${h.bin}" 2>/dev/null; chmod +x "${dir}/${h.bin}"`]);
   }
   return dir;
