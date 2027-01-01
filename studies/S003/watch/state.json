@@ -103,9 +103,9 @@
    }
   },
   "qwen": {
-   "version": "0.35.1",
-   "measured": "2026-12-31",
-   "where": "GitHub Actions linux-x64, run 52983606591",
+   "version": "0.36.0",
+   "measured": "2027-01-01",
+   "where": "GitHub Actions linux-x64, run 53156008291",
    "row": {
     "arms": {
      "a": [
@@ -131,12 +131,12 @@
       "S003C-F-CLAUDEMD": 1
      }
     },
-    "tools": 9,
-    "bytes_b": 34002,
+    "tools": 10,
+    "bytes_b": 42161,
     "s004": {
-     "total": 7874,
-     "tools": 2829,
-     "system": 3083
+     "total": 9859,
+     "tools": 3847,
+     "system": 4049
     }
    }
   },

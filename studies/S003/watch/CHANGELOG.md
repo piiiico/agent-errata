@@ -2,6 +2,7 @@
 
 Re-measured on every release of the 10 harnesses in [S003](../../S003.md) and [S004](../../S004.md). Newest first. Daily run logs: https://github.com/piiiico/agent-errata/actions/workflows/harness-watch.yml
 
+- **2027-01-01** · Qwen Code 0.35.1 → 0.36.0: CHANGED: S004 total 7,874 → 9,859 tokens, +25.2% (tools 9 → 10). [row](runs/2027-01-01-qwen-0.36.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/53156008291)
 - **2026-12-31** · Qwen Code 0.35.0 → 0.35.1: re-measured, unchanged (S004 total 7,873 → 7,874 tokens, +0.0%). [row](runs/2026-12-31-qwen-0.35.1.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/52983606591)
 - **2026-12-30** · Qwen Code 0.34.0 → 0.35.0: re-measured, unchanged (S004 total 7,873 → 7,873 tokens, +0.0%). [row](runs/2026-12-30-qwen-0.35.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/52770186091)
 - **2026-12-29** · Qwen Code 0.33.1 → 0.34.0: re-measured, unchanged (S004 total 7,777 → 7,873 tokens, +1.2%, tools 8 → 9). [row](runs/2026-12-29-qwen-0.34.0.json) · [run log](https://github.com/piiiico/agent-errata/actions/runs/52549027464)
