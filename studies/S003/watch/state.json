@@ -103,9 +103,9 @@
    }
   },
   "qwen": {
-   "version": "0.36.0",
-   "measured": "2027-01-01",
-   "where": "GitHub Actions linux-x64, run 53156008291",
+   "version": "0.36.1",
+   "measured": "2027-01-02",
+   "where": "GitHub Actions linux-x64, run 53306403770",
    "row": {
     "arms": {
      "a": [
@@ -132,9 +132,9 @@
      }
     },
     "tools": 10,
-    "bytes_b": 42161,
+    "bytes_b": 42163,
     "s004": {
-     "total": 9859,
+     "total": 9858,
      "tools": 3847,
      "system": 4049
     }
@@ -178,9 +178,9 @@
    }
   },
   "kilo": {
-   "version": "7.11.3",
-   "measured": "2026-12-24",
-   "where": "GitHub Actions linux-x64, run 51600059290",
+   "version": "7.11.5",
+   "measured": "2027-01-02",
+   "where": "GitHub Actions linux-x64, run 53306403770",
    "row": {
     "arms": {
      "a": [
