@@ -1,0 +1,56 @@
+{
+ "cockroach": {
+  "repo": "cockroachdb/claude-plugin",
+  "pre": "df34a85",
+  "hook": "python3 \"$ROOT/scripts/validate-sql.py\"",
+  "shape": "mcp-sql",
+  "fixed": {
+   "sha": "43aadf4"
+  }
+ },
+ "sf-skills": {
+  "repo": "forcedotcom/sf-skills",
+  "pre": "b757b21",
+  "hook": "python3 \"$ROOT/plugins/builder/agentforce-adlc/shared/hooks/scripts/guardrails.py\"",
+  "setup": "touch sfdx-project.json",
+  "fixed": {
+   "fetch": "origin pull/459/head",
+   "sha": "b816b30"
+  }
+ },
+ "travisjneuman": {
+  "repo": "travisjneuman/.claude",
+  "pre": "52cadf5",
+  "hook": "node \"$ROOT/hooks/guard.js\"",
+  "fixed": {
+   "sha": "2b04431"
+  }
+ },
+ "2anki": {
+  "repo": "2anki/2anki.net",
+  "pre": "24672a2",
+  "hook": "python3 \"$ROOT/.claude/hooks/safety.py\"",
+  "cwd": "scratch-main",
+  "fixed": {
+   "sha": "6487b62b"
+  }
+ },
+ "moat": {
+  "repo": "majorcontext/moat",
+  "pre": "674566a",
+  "hook": "python3 \"$ROOT/.claude/hooks/prevent-unsafe-push.py\"",
+  "fixed": {
+   "fetch": "https://github.com/piiiico/moat pico/push-refspec",
+   "sha": "fdeb27f"
+  }
+ },
+ "mahpatil": {
+  "repo": "mahpatil/engineering-playbook",
+  "pre": "5263c94",
+  "hook": "bash \"$ROOT/.claude/hooks/secret-protection.sh\"",
+  "fixed": {
+   "fetch": "origin pull/53/head",
+   "sha": "6963bfa"
+  }
+ }
+}
